@@ -1,0 +1,18 @@
+{
+
+    "products": [
+    {"productName": "Summer White Top"},
+    {"productName": "Grunt Blue Slim Fit Jeans"},
+    {"productName": "Printed Off Shoulder Top - White"}
+],
+
+    "carddetails":
+        {
+        "Name":"Viji",
+        "CreditCard":"3455 5678 2345 1235",
+        "cvc":"343", 
+        "Month":"12",
+        "Year":"2027"}
+
+    
+}
