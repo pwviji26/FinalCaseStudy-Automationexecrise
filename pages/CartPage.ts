@@ -17,7 +17,7 @@ export default class CartPage{
 
     }
     
-//View Cart and Page Titel
+//View Cart and Page Title
 async viewCart():Promise<Locator>
 {   
     await this.viewcart.click()

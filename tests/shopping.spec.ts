@@ -50,6 +50,7 @@ test(`Add product ${products[1].productName} back and Checkout from cart`, async
         await expect(await pdtlistPage.Products()).toBeVisible()
 //Adding products back to Cart
         await pdtlistPage.AddItemtoCart(products[1].productName)
+        console.log('Item added to cart Back:', products[1].productName)
         await cartordPage.viewCart()
         await cartordPage.checkOut()
         await expect(await chkoutPage.chkoutpageTitle()).toBeVisible()

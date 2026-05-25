@@ -3,7 +3,10 @@
     "@types/node": "^25.9.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.60.0"
+    "@playwright/test": "^1.60.0",
+    "allure": "^3.8.2",
+    "allure-commandline": "^2.41.0",
+    "allure-playwright": "^3.9.0"
   },
   "scripts": {}
 }
