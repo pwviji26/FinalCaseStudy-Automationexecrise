@@ -16,6 +16,7 @@ Setup('Login to the Application',async({page})=>   {
     await page.getByRole('button', { name: 'Login' }).click();
     await expect(page.getByText('Logged in as '+Username)).toBeVisible();
     await expect(page.locator('#header')).toContainText('Logged in as '+Username);
+    await expect(page).toHaveTitle(/Automation Exercise/)
     await page.context().storageState({path: STORAGE_STATE})
 
     })

@@ -15,7 +15,10 @@ test.describe('Place Order:',()=>
    
     test.beforeEach(async({page})=>
     {
-        await page.goto('https://automationexercise.com/')
+        await page.goto('https://automationexercise.com/',{
+  waitUntil: 'load',timeout:60000,
+})
+        await page.waitForLoadState();
         pdtlistPage= new ProductListPage(page)
         cartordPage= new CartPage(page)
         chkoutPage= new CheckoutPage(page)
@@ -29,14 +32,18 @@ products.forEach((product,index) => {
 test(`Add Products to Cart ${product.productName}`, async ({page})=>
         { 
         
+        await pdtlistPage.closeAddPopup()
         await expect(await pdtlistPage.Products()).toBeVisible()
         await pdtlistPage.AddItemtoCart(products[index].productName)
+        await pdtlistPage.closeAddPopup()
       })
 })
 
 //View Cart and Delete 2nd Product from JSON
 test(`View Cart and Delete Product ${products[1].productName} from cart`, async ({page})=>
         { 
+        
+        await pdtlistPage.closeAddPopup()
         await cartordPage.viewCart()               
         await cartordPage.itemsAdded(products[0].productName)
         await cartordPage.itemsAdded(products[1].productName) 
@@ -47,6 +54,8 @@ test(`View Cart and Delete Product ${products[1].productName} from cart`, async 
 //Adding deleted product again and Checkout
 test(`Add product ${products[1].productName} back and Checkout from cart`, async ({page})=>
         { 
+
+        await pdtlistPage.closeAddPopup()
         await expect(await pdtlistPage.Products()).toBeVisible()
 //Adding products back to Cart
         await pdtlistPage.AddItemtoCart(products[1].productName)
@@ -60,6 +69,7 @@ test(`Add product ${products[1].productName} back and Checkout from cart`, async
 //Review the cart and Place Order
 test('Place and Confirm Order', async ({page})=>
         { 
+            await pdtlistPage.closeAddPopup()
             await cartordPage.viewCart()
             await cartordPage.checkOut()
             await chkoutPage.PlaceOrder('Process the Order to Delivery Addrss')

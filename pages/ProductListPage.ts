@@ -1,4 +1,4 @@
-import {Page, Locator, expect} from '@playwright/test'
+import {Page, Locator, expect, FrameLocator, Frame} from '@playwright/test'
 
 export default class ProductListPage{
     readonly page:Page
@@ -7,8 +7,7 @@ export default class ProductListPage{
     readonly submitsearch:Locator
     readonly heading:Locator
     readonly PdtMenu:Locator
-    // readonly Womenctg:Locator
-    // readonly Womentopctg:Locator
+    //readonly addframe:FrameLocator
     readonly clsadd:Locator
     readonly viewpdt:Locator
     readonly searchitem:Locator
@@ -18,19 +17,35 @@ export default class ProductListPage{
         this.page=page
         this.PdtMenu =this.page.getByRole('link', { name: ' Products' });
         this.heading=this.page.getByRole('heading', { name: 'All Products' });
-        // this.Womenctg= this.page.getByRole('link', { name: ' Women' });
-        // this.Womentopctg=this.page.getByRole('link', { name: 'Tops' });
         this.viewpdt=this.page.getByRole('link', { name: ' View Product' }).nth(0);
         this.addTocart=this.page.getByRole('button', { name: ' Add to cart' });
         this.cntshopping=this.page.getByRole('button', { name: 'Continue Shopping' });
         this.searchitem=this.page.getByRole('textbox', { name: 'Search Product' });
         this.submitsearch=this.page.locator('#submit_search');
-        this.clsadd=this.page.locator('iframe[name="aswift_3"]').contentFrame().getByRole('button', { name: 'Close ad' });
-
-
+        this.clsadd=this.page.locator('iframe[aria-label="Advertisement"]').first().contentFrame().getByRole('button', { name: 'Close ad' }).first();
     }
 
 //Check Products page is Navigated
+
+async closeAddPopup()
+{
+    try{
+
+        if(await this.clsadd.isVisible({timeout:2000})){
+            await this.clsadd.click()
+            console.log("Add Pop Up Closed")
+
+        }
+        // else{
+        //     console.log("Close button not Found")
+        // }
+
+    }catch (error)
+    {
+        //Popup Not Present Continue
+         console.log("Error handling iframe", error)
+    }
+}
   async Products():Promise<Locator>
     {
         await this.PdtMenu.click()

@@ -14,6 +14,7 @@ export const STORAGE_STATE='auth/user.json'
  */
 export default defineConfig({
   testDir: './tests',
+  timeout:60000,
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -45,15 +46,32 @@ export default defineConfig({
     //   use: { ...devices['Desktop Chrome'] },
     // },
 
-      {
+    {
+      name: 'setup',
+      testMatch:'**/global.setup.ts'
+    },
+
+    {
       name: 'Shopping',  
       testMatch:'**/*shopping.spec.ts',
-      //teardown: 'Logout App',
+      dependencies:['setup'], 
+      teardown: 'Logout App',
       use: { 
         ...devices['Desktop Chrome'] ,
         storageState: STORAGE_STATE
     
       },
+    },
+
+      {
+      name: 'Logout App', 
+      testMatch:'**/*.teardown.ts', 
+      use: { 
+        ...devices['Desktop Chrome'] ,
+        storageState: STORAGE_STATE
+    
+      },
+    
     },
 
     // {
