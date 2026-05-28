@@ -2,81 +2,175 @@
   "cookies": [
     {
       "name": "csrftoken",
-      "value": "dhHL3u21LHFZHnE5xNxmYuiuh7gxn7YS8v4hfAuJellPVl22yBOQMfJVz7OJFETW",
+      "value": "Ei0PvPCLrEt0J2i5FKKRuFRPZMH0Ez0n8tR1IIyTyVFmzQiyREH3EpNFGDOsXKIa",
       "domain": "automationexercise.com",
       "path": "/",
-      "expires": 1811226170.780523,
+      "expires": 1811399801.957017,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "IDE",
-      "value": "AHWqTUmWTpEEsw1x1M-J5oLKBBNM2dXlj2vkVtWqBcgfFmW_WijluKrp6C8AAtbb9Sg",
+      "value": "AHWqTUm3wCs6HFrV3Pq2_aBD4Gkz5OrTl7ozAgvHZ5NpCI-07zDNsRAU-NKHEgrJVgQ",
       "domain": ".doubleclick.net",
       "path": "/",
-      "expires": 1814336567.147914,
+      "expires": 1814510177.66452,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "__gads",
-      "value": "ID=44d9d04950665210:T=1779776566:RT=1779776566:S=ALNI_MawI7Jzx7hFZANo4pOMiG-xf4lHJw",
+      "value": "ID=dfa237659ffd0461:T=1779950177:RT=1779950177:S=ALNI_MYy7lhF7qkZUABZcJZoz7LujIeUkA",
       "domain": ".automationexercise.com",
       "path": "/",
-      "expires": 1813472566,
+      "expires": 1813646177,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "__gpi",
-      "value": "UID=000014326e75d167:T=1779776566:RT=1779776566:S=ALNI_MY_c_buMDisyXbIQ2eHZNmiC9xIzA",
+      "value": "UID=000013abd17121fe:T=1779950177:RT=1779950177:S=ALNI_MYaIR9dnqRNYEVXvfaAuUxafaVlIg",
       "domain": ".automationexercise.com",
       "path": "/",
-      "expires": 1813472566,
+      "expires": 1813646177,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "__eoi",
-      "value": "ID=c0f794dd31d4b104:T=1779776566:RT=1779776566:S=AA-AfjaxXyT6z2uJ0PLI6hrTEKna",
+      "value": "ID=1033aec5ae3a1114:T=1779950177:RT=1779950177:S=AA-AfjYt78_75bTirSZ0hMe05rSA",
       "domain": ".automationexercise.com",
       "path": "/",
-      "expires": 1795328566,
+      "expires": 1795502177,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "FCCDCF",
-      "value": "%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%22bb607d50-331f-4f03-a3d4-d43d6718e0eb%5C%22%2C%5B1779776566%2C697000000%5D%5D%22%5D%5D%5D",
-      "domain": ".automationexercise.com",
+      "name": "CMPS",
+      "value": "5917",
+      "domain": ".casalemedia.com",
       "path": "/",
-      "expires": 1813472568,
+      "expires": 1787726178.039536,
       "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
+      "secure": true,
+      "sameSite": "None"
     },
     {
-      "name": "FCNEC",
-      "value": "%5B%5B%22AKsRol9qpV0whrHUXldNC18YFxoKLRmZELlldkcPXEqOEeXdiiNfEQhm3QqIrg_r_l55H8oq6gB9VzDTYjY08m5F2fqvyh_a2oNbLGj6nRSTxABCDuk7N01PK75b66SWbUquF6MTGcQi-CLw1i38c079MvZoPw_OLg%3D%3D%22%5D%5D",
+      "name": "CMPRO",
+      "value": "5917",
+      "domain": ".casalemedia.com",
+      "path": "/",
+      "expires": 1787726201.176826,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CMID",
+      "value": "ahfiYm4sB8EADBh.CKqx8QAA",
+      "domain": ".casalemedia.com",
+      "path": "/",
+      "expires": 1811486201.176717,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "APC",
+      "value": "AfxxVi76jasCnIG3rCOobYT7Tbc2W4LH7a3bQmnURG7blP9HyOQEKg",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1795502178.961806,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://automationexercise.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "XANDR_PANID",
+      "value": "H85UAv6M2uNpEPtkwaIi6Zy-nG03khLh_YSWvv89wa1j9ZF_FWdPtF1nEIT_bIxSGQCYLMLiYYWAgbhrhYm1H_CnPXaDT9OfIZSqqLaoyNo.",
+      "domain": ".adnxs.com",
+      "path": "/",
+      "expires": 1787726200.840014,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://automationexercise.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "uuid2",
+      "value": "8174623039772437084",
+      "domain": ".adnxs.com",
+      "path": "/",
+      "expires": 1787726200.840359,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "anj",
+      "value": "dTM7k!M41.D>6NRF']wIg2ImMJ<sV8!A#FZ.TOKKnyW<U1`VROYQM-:PTeD9QhogA`V[h/IdtdO^/iN0D(4Xf/TRov<QG=%9sk@3@'s>T4'8w[",
+      "domain": ".adnxs.com",
+      "path": "/",
+      "expires": 1787726200.840244,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "FCCDCF",
+      "value": "%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%22b9c50b27-7bbf-4b76-8006-effc2b38929d%5C%22%2C%5B1779950177%2C89000000%5D%5D%22%5D%5D%5D",
       "domain": ".automationexercise.com",
       "path": "/",
-      "expires": 1811312569,
+      "expires": 1813646201,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "sessionid",
-      "value": "jbm5jibwx92xfo5nevsh5gyyo881ky9q",
+      "value": "d7jtiljxka76phmsookncrkxf5w6h6i2",
       "domain": "automationexercise.com",
       "path": "/",
-      "expires": 1780986169.868283,
+      "expires": 1781159801.047286,
       "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tt_viewer",
+      "value": "f71aeca7-899a-4145-8f3b-bbe566909187",
+      "domain": ".teads.tv",
+      "path": "/",
+      "expires": 1811399801.291294,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "adxppthrd",
+      "value": "a96c5162-ef51-4f3a-8b47-55edef593a6a",
+      "domain": ".docomo.ne.jp",
+      "path": "/",
+      "expires": 1814510201.500461,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "FCNEC",
+      "value": "%5B%5B%22AKsRol_Yt2834LSsazq6mJ22Elp4smLK9PRWm2lmvns6C-sCvUN9NasbQX6ibRbOqKqKqLo24d-kZNJkhthORq-omCZxCkgY1Lqu6iDAC9HwiOiKywpo8DR62wNzH1xDVc1S1KDf4nNEQqZlspF9QtulPVjNT0hkQg%3D%3D%22%5D%5D",
+      "domain": ".automationexercise.com",
+      "path": "/",
+      "expires": 1811486201,
+      "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     }
@@ -91,7 +185,16 @@
         },
         {
           "name": "google_ama_config",
-          "value": "[[[[null,1,null,[],null,null,\"BODY>SECTION>DIV.container>DIV.row\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],2,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY>FOOTER#footer\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[2,4]],[[null,0,null,[],null,null,\"DIV#slider-carousel\"],4,[\"10px\",\"10px\",1],[1],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"SECTION#form\"],4,[\"10px\",\"185px\",1],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY\"],3,[\"10px\",\"10px\",1],[5],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"30px\",1],[0],null,[],[],1,[],[]],[[null,1,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-widget>DIV.container>DIV.row\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],4,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV#accordian\"],4,[\"10px\",\"35px\",0],[0],null,[],[],1,[],[]],[[null,1,null,[],null,null,\"BODY>SECTION>DIV.container\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY\"],2,[\"10px\",\"10px\",1],[4],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],3,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,2,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-widget\"],1,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY>SECTION>DIV.container>DIV.row>DIV\"],3,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]]],[],[1779862968307],\"20260520_083439\",[],[[[[null,0,null,[],null,null,\"DIV#slider-carousel>DIV.carousel-inner>DIV.item.active.left>DIV\"],[null,null,null,[],null,null,\"P\"],null,[null,null,null,[],null,null,\"H1,H2,P\"]]]],[[null,[1,3,2,5],null,\"4334590153\",[],[],[0,2],null,null,[1,null,2,16,480,1],[]]],[null,[[1,\"1vp\",[[4,\"2vp\",\"2vp\"],[6,\"3vp\",\"3vp\"]],8,\"1vp\",0.30000001,[\"0.2vp\",\"0vp\",2]],[2,\"300px\",[[4,\"600px\",\"600px\"],[6,\"900px\",\"900px\"]],8,\"300px\",0.30000001,[\"60px\",\"0px\",2]]]],null,null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,null,0],null,null,[1,null,null,[]],null,[1188555880],null,null,[1779529042412],null,null,null,null,null,null,null,null,null,[[\"Toggle toolbar expansion\",\"Toggle privacy and legal settings display\",\"Dismiss privacy and legal settings display\"]]]"
+          "value": "[[[[null,1,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-widget\"],1,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV#accordian\"],4,[\"10px\",\"35px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],3,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY>FOOTER#footer\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[2,4]],[[null,1,null,[],null,null,\"BODY>SECTION>DIV.container\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,2,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY>SECTION>DIV.container>DIV.row>DIV\"],3,[\"10px\",\"10px\",0],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY\"],2,[\"10px\",\"10px\",1],[4],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],2,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,1,null,[],null,null,\"BODY>SECTION>DIV.container>DIV.row\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV#slider-carousel\"],4,[\"10px\",\"10px\",1],[1],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"SECTION#form\"],4,[\"10px\",\"185px\",1],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-bottom\"],4,[\"10px\",\"10px\",0],[5],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV#accordian>DIV.panel.panel-default>DIV.panel-heading>.panel-title\"],1,[\"10px\",\"30px\",1],[0],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"DIV.footer-widget>DIV.container>DIV.row\"],4,[\"10px\",\"10px\",0],[3],null,[],[],1,[],[]],[[null,0,null,[],null,null,\"BODY\"],3,[\"10px\",\"10px\",1],[5],null,[],[],1,[],[]]],[],[1780036600496],\"20260524_103429\",[],[[[[null,0,null,[],null,null,\"DIV#slider-carousel>DIV.carousel-inner>DIV.item.active.left>DIV\"],[null,null,null,[],null,null,\"P\"],null,[null,null,null,[],null,null,\"H1,H2,P\"]]]],[[null,[1,3,2,5],null,\"4334590153\",[],[],[0,2],null,null,[1,null,2,16,480,1],[]]],[null,[[1,\"1vp\",[[4,\"2vp\",\"2vp\"],[6,\"3vp\",\"3vp\"]],8,\"1vp\",0.30000001,[\"0.2vp\",\"0vp\",2]],[2,\"300px\",[[4,\"600px\",\"600px\"],[6,\"900px\",\"900px\"]],8,\"300px\",0.30000001,[\"60px\",\"0px\",2]]]],null,null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,null,0],null,null,[1,null,null,[]],null,[1742115709],null,null,[1779788354748],null,null,null,null,[null,null,null,null,null,[95391804]],null,null,null,null,[[\"Toggle toolbar expansion\",\"Toggle privacy and legal settings display\",\"Dismiss privacy and legal settings display\"]]]"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::h",
+          "value": "1779950199324"
         }
       ]
     }

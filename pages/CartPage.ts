@@ -5,15 +5,17 @@ export default class CartPage{
     readonly viewcart:Locator
     readonly cartheading:Locator
     readonly item:Locator
+    readonly iteminCart:Locator
     readonly chkoutBtn:Locator
   
     constructor(page:Page)
     {
          this.page=page
          this.viewcart= this.page.getByRole('link', { name: ' Cart' });
-         this.cartheading=this.page.getByText('Shopping Cart');
+         this.cartheading=this.page.locator('li.active');
          this.item= this.page.locator('tbody tr');
-         this.chkoutBtn=this.page.getByText('Proceed To Checkout');      
+         this.chkoutBtn=this.page.getByText('Proceed To Checkout'); 
+         this.iteminCart= this.item.locator('td.cart_description' );
 
     }
     
@@ -22,14 +24,15 @@ async viewCart():Promise<Locator>
 {   
     await this.viewcart.click()
     return this.cartheading
-    const itemCount= await this.item.count()
-    console.log('Navigated to Cart and No of Items in Cart:'+ itemCount)
+
  }
 
  //Check Items in Cart
-async itemsAdded(pdtadded:string)
+async itemsAdded(pdtadded:string):Promise<Locator>
 {   
-    await expect(this.item.filter({hasText:pdtadded})).toBeVisible()
+    const itemrow= this.item.filter({hasText:pdtadded});
+    return itemrow
+   
    
  }
 
@@ -41,6 +44,7 @@ async removeItemfromCart(pdttoDelete:string)
     console.log('Product to be Deleted:'+ pdttoDelete)
     const itemrow=this.item.filter({hasText:pdttoDelete}).first()
     await itemrow.locator('.cart_quantity_delete' ).click();
+    console.log(itemrow)
     await expect(itemrow).not.toBeVisible()
     
  }

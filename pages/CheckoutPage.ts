@@ -13,7 +13,7 @@ export default class CheckoutPage{
     constructor(page:Page)
     {
          this.page=page
-         this.ptitle=this.page.getByText('Checkout')
+         this.ptitle=this.page.locator('li.active')
          this.deliveryadd= this.page.getByRole('heading', { name: 'Your delivery address' })
          this.billingadd= this.page.getByRole('heading', { name: 'Your billing address' })
          this.commentbx= this.page.locator('textarea[name="message"]');

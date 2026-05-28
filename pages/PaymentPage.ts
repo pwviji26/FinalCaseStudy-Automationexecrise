@@ -20,7 +20,7 @@ export default class PaymentPage{
     constructor(page:Page)
     {
          this.page=page
-         this.ptitle=this.page.getByText('Payment')
+         this.ptitle=this.page.locator('li.active')
          this.pheading=this.page.getByRole('heading', { name: 'Payment' });
          this.nameoncard=this.page.locator('input[name="name_on_card"]');
          this.cardnum=this.page.locator('input[name="card_number"]');
@@ -30,11 +30,9 @@ export default class PaymentPage{
          this.placencnfordBtn=this.page.getByRole('button', { name: 'Pay and Confirm Order' });
          this.ordrtitle=this.page.getByText('Order Placed!');
          this.confirmmsg=this.page.getByText('Congratulations! Your order');
-        //const downloadPromise = page.waitForEvent('download');
-        this.downloadinvoicebtn=this.page.getByRole('link', { name: 'Download Invoice' });
-        //const download = await downloadPromise;
-        this.continueBtn=this.page.getByRole('link', { name: 'Continue' });
-        this.homepage=this.page.getByRole('link', { name: ' Home' });
+         this.downloadinvoicebtn=this.page.getByRole('link', { name: 'Download Invoice' });
+         this.continueBtn=this.page.getByRole('link', { name: 'Continue' });
+         this.homepage=this.page.getByRole('link', { name: ' Home' });
 
     }
 
@@ -49,8 +47,7 @@ async paymentpageTitle():Promise<Locator>
 //Submit the Order with Card details from JSON
 async PlaceOrderandConfirm(Cname: string,Cnum:string,Ccvc:string,Cmonth:string,Cyear:string)
 {   
-    // await expect(this.ptitle).toBeVisible()
-    // await expect(this.pheading).toBeVisible()
+    await expect(this.pheading).toBeVisible()
     await this.nameoncard.fill(Cname)  
     await this.cardnum.fill(Cnum) 
     await this.cvc.fill(Ccvc) 
@@ -60,13 +57,13 @@ async PlaceOrderandConfirm(Cname: string,Cnum:string,Ccvc:string,Cmonth:string,C
 
  }
 
- async OderConfirmation()
+ async OderConfirmation():Promise<Locator>
 {   
    
     await expect(this.ordrtitle).toBeVisible()
     await expect(this.confirmmsg).toBeVisible() 
     await this.continueBtn.click()
-    await expect(this.homepage).toBeVisible()
+    return this.homepage
 
  }
 }
